@@ -1,0 +1,414 @@
+/* GLOBAL STYLES */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  background: #fff;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #6A0DAD; /* 💜 Softer purple tone */
+  color: #fff;
+  padding: 15px 30px;
+}
+
+header .profile-header {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+/* 🔹 Updated name styling (Maria Asad) */
+header .profile-header h2 {
+  color: #fff;
+  margin-bottom: 2px;
+  font-size: 2rem;           /* Larger, more prominent */
+  letter-spacing: 1.5px;     /* Subtle spacing */
+  font-weight: 700;          /* Bold */
+  text-transform: capitalize;
+  font-family: 'Poppins', sans-serif; /* Modern clean font */
+}
+
+header .profile-header p {
+  color: #fff;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  font-style: italic;
+}
+
+header .profile-header a {
+  color: #fff;
+  font-style: italic;
+  margin-left: 5px;
+}
+
+header .profile-header a:hover {
+  color: #ffcc00;
+}
+
+header .profile-header i {
+  color: #fff;
+  margin-right: 5px;
+}
+
+/* NAVIGATION LINKS */
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 20px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  text-decoration: underline;
+  color: #f9f9f8;
+}
+
+
+.section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section h2 {
+  color: #4B0082;
+  font-size: 1.8rem;
+  margin-bottom: 20px;
+}
+
+
+.about-container {
+  display: flex;
+  align-items: center;
+  justify-content: start;
+  gap: 40px;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.about-image img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #4B0082;
+}
+
+.about-text {
+  max-width: 600px;
+}
+
+.about-text h1 {
+  color: #4B0082;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.about-text p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+
+.skills-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: 18px;
+  margin-top: 20px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.skill {
+  background: #fafafa;
+  border: 2px solid #e0e0e0;
+  border-radius: 10px;
+  width: calc(25% - 18px);
+  min-width: 140px;
+  text-align: center;
+  padding: 12px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.skill:hover {
+  transform: translateY(-5px);
+  border-color: #4B0082;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.skill img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+  margin-bottom: 8px;
+}
+
+.skill p {
+  font-weight: bold;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.skill span {
+  display: block;
+  color: #5f5b5b;
+  font-size: 12px;
+  font-weight: normal;
+}
+
+
+#projects {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.project {
+  margin-bottom: 25px;
+}
+
+.project h3 {
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.project p {
+  font-size: 0.95rem;
+  font-weight: normal;
+  color: #333;
+  margin-left: 15px;
+  line-height: 1.6;
+}
+
+#projects hr {
+  width: 80%;
+  margin: 15px auto;
+  border: 0;
+  border-top: 1px solid #ccc;
+  opacity: 0.8;
+}
+
+
+.recommendations-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 20px;
+  max-width: 950px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.recommendation-card {
+  border: 2px solid #ccc;
+  border-radius: 12px;
+  background-color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  padding: 18px;
+  font-style: italic;
+  color: #111;
+  line-height: 1.5;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.recommendation-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+
+@media (max-width: 900px) {
+  .recommendations-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .recommendations-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+.recommendation-form {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.recommendation-form h3 {
+  color: #4B0082;
+  margin-bottom: 15px;
+  font-size: 1.3rem;
+}
+
+.recommendation-form input,
+.recommendation-form textarea {
+  width: 50%;
+  max-width: 450px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.recommendation-form button {
+  background-color: #4B0082;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 25px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.recommendation-form button:hover {
+  background-color: #6f42c1;
+}
+
+/* POPUP */
+#popup {
+  display: none;
+  position: fixed;
+  bottom: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #E6CCFF;
+  color: #000;
+  text-align: center;
+  padding: 25px;
+  border-radius: 15px;
+  width: 90%;
+  max-width: 380px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 9999;
+  animation: fadeInPopup 0.4s ease-in-out;
+}
+
+.popup-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* ✅ Circle checkmark */
+.checkmark {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid #4B0082;
+  color: #4B0082;
+  font-size: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 5px;
+}
+
+#popup p {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0;
+  white-space: nowrap; /* ✅ ensures text stays on one line */
+}
+
+#popup button {
+  background-color: #fff;
+  border: 2px solid #800080;
+  padding: 10px 25px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #800080;
+  transition: all 0.3s ease;
+}
+
+#popup button:hover {
+  background-color: #800080;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ✅ Purple quotation marks for recommendations */
+.recommendation-card p::before {
+  content: "“ ";
+  color: #800080;
+  font-size: 1.2rem;
+}
+
+.recommendation-card p::after {
+  content: " ”";
+  color: #800080;
+  font-size: 1.2rem;
+}
+
+/* Smooth animation */
+@keyframes fadeInPopup {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 10%);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+/* HOME BUTTON */
+#homeBtn {
+  position: fixed;
+  bottom: 100px;
+  right: 25px;
+  background-color: #4B0082;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  font-size: 22px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25);
+  transition: all 0.3s ease;
+  z-index: 10000;
+}
+
+#homeBtn:hover {
+  background-color: #6f42c1;
+  transform: translateY(-5px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .recommendation-card {
+    width: 90%;
+  }
+
+  .recommendation-form input,
+  .recommendation-form textarea {
+    width: 80%;
+  }
+}
