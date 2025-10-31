@@ -61,20 +61,21 @@ header .profile-header i {
   color: #fff;
   margin-right: 5px;
 }
-
 /* NAVIGATION LINKS */
 nav a {
   color: #fff;
   text-decoration: none;
   margin-left: 20px;
-  font-weight: bold;
+  font-weight: normal; /* Default normal */
   transition: 0.3s;
 }
 
 nav a:hover {
   text-decoration: underline;
   color: #f9f9f8;
+  font-weight: bold; /* Hover par bold */
 }
+
 
 
 .section {
